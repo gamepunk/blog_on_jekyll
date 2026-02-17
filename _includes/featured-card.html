@@ -1,0 +1,20 @@
+{% assign post = site.posts.first %}
+
+<section class="featured">
+  <a href="{{ post.url }}" class="featured__card">
+    <div class="featured__image" style="background-image: url('{{ post.image }}'); height: 100%;">
+    </div>
+    <div class="featured__content">
+      <div class="featured__meta">
+        <span class="featured__category">{{ post.category | capitalize }}</span>
+      </div>
+      <h2 class="featured__title">{{ post.title }}</h2>
+      <p class="featured__excerpt">{{ post.excerpt | strip_html | truncate: 280 }}</p>
+      <div class="featured__info">
+        <span>{{ post.date | date: "%B %-d, %Y" }}</span>
+        <span class="featured__dot"></span>
+        <span>{{ post.reading }} min read</span>
+      </div>
+    </div>
+  </a>
+</section>

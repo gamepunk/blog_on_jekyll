@@ -1,0 +1,29 @@
+<article class="card"{% if delay %} style="animation-delay: {{ delay }}s"{% endif %}>
+  <a href="{{ post.url }}">
+    <div class="card__image">
+
+      {% if post.image %}
+      <div class="card__image__content" style="background-image: url('{{ post.image }}'); height: 100%;"></div>
+      {% else %}
+      <!-- Pattern 2: Dots grid -->
+      <div class="fallback fallback--pattern-2" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 180px;">
+        <div class="fallback__box">✨</div>
+      </div>
+
+      {% endif %}
+
+      {% if page.url == '/' %}
+      <span class="card__category">{{ post.category | capitalize }}</span>
+      {% endif %}
+    </div>
+    <div class="card__body">
+      <h3 class="card__title">{{ post.title }}</h3>
+      <p class="card__excerpt">{{ post.excerpt | strip_html | truncate: 128 }}</p>
+      <div class="card__meta">
+        <span>{{ post.date | date: "%B %-d, %Y" }}</span>
+        <span class="card__dot"></span>
+        <span>{{ post.reading }} min read</span>
+      </div>
+    </div>
+  </a>
+</article>

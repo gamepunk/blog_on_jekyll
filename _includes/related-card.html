@@ -1,0 +1,12 @@
+<section class="articles" style="padding-top: 0;">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 40px 20px;">
+    <h2 style="font-size: 28px; margin-bottom: 32px;">Related Posts</h2>
+  </div>
+  <div class="articles__grid">
+    {% assign related = site.posts | where:"category", page.category | where_exp:"p","p.url != page.url" | slice: 0, 3 %}
+    {% for post in related %}
+      {% assign delay = forloop.index | times: 0.1 %}
+      {% include article-card.html post=post delay=delay %}
+    {% endfor %}
+  </div>
+</section>

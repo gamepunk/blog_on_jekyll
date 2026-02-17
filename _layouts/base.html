@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    {% if page.url == '/' %}
+      <title>{{ site.title }}</title>
+    {% else %}
+    <title>{{ page.title }} | {{ site.title }}</title>
+    {% endif %}
+    <meta name="description" content="{{ site.description }}">
+
+    {% include fonts.html %}
+
+    <link rel="icon" href="/img/favicon.png"/>
+    <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
+
+    <link type="application/atom+xml" rel="alternate" href="/feed.xml" title="Instapaper Blog" />
+
+    {% seo %}
+
+  </head>
+  <body>
+    {% include nav.html %}
+
+    {{ content }}
+
+    {% include footer.html %}
+
+    <script src="/assets/js/main.js"></script>
+
+    {% if jekyll.environment == "production" %}
+    {% include google-analytics.html %}
+    {% endif %}
+  </body>
+</html>

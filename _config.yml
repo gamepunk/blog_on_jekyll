@@ -1,0 +1,28 @@
+url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "" # the subpath of your site, e.g. /blog
+title: "Instapaper Blog"
+description: "Product updates, company announcements, and posts from the team building your favorite save-for-later app."
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+author:
+  name: Instapaper
+
+logo: img/logo.svg
+twitter:
+  username: instapaper
+  card: summary_large_image
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - .git
+  - .gitignore
+  - json_to_posts.rb
+  - posts.json

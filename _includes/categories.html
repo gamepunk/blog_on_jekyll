@@ -1,0 +1,11 @@
+<div class="categories">
+  <ul class="categories__list">
+    <li><a href="/" class="categories__btn {% if page.url == '/' %}categories__btn--active{% endif %}">All</a></li>
+    {% for category in site.data.categories %}
+      {% assign posts = site.categories[category.key] %}
+      {% if posts %}
+        <li><a href="/category/{{ category.key }}" class="categories__btn {% if page.title == category.name %}categories__btn--active{% endif %}">{{ category.name }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</div>

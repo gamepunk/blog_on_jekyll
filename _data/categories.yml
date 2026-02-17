@@ -1,0 +1,34 @@
+- key: features
+  name: Features
+  description: Updates about new and improved Instapaper features.
+  gradient: "135deg, #667eea 0%, #764ba2 100%"
+
+- key: announcements
+  name: Announcements
+  description: Important news and announcements from the Instapaper team.
+  gradient: "135deg, #11998e 0%, #38ef7d 100%"
+
+- key: pricing
+  name: Pricing
+  description: Information about Instapaper pricing and Premium features.
+  gradient: "135deg, #667eea 0%, #764ba2 100%"
+
+- key: company
+  name: Company
+  description: News about Instapaper as a company.
+  gradient: "135deg, #4facfe 0%, #00f2fe 100%"
+
+- key: outages
+  name: Outages
+  description: The latest status updates, maintenance announcements, and outage reports for Instapaper.
+  gradient: "135deg, #ff6348 0%, #ff6b6b 100%"
+
+- key: api
+  name: API
+  description: Developer resources and API documentation for Instapaper.
+  gradient: "135deg, #667eea 0%, #764ba2 100%"
+
+- key: reviews
+  name: Reviews
+  description: Reviews and coverage of Instapaper in the press.
+  gradient: "135deg, #f2994a 0%, #f2c94c 100%"
